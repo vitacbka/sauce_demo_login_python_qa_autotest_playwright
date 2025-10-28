@@ -1,0 +1,5 @@
+USERNAME_INPUT_LOCATOR = "[data-test='username']"
+PASSWORD_INPUT_LOCATOR = "[data-test='password']"
+LOGIN_BUTTON_LOCATOR = "[data-test='login-button']"
+ERROR_MESSAGE_LOCATOR = "[data-test='error']"
+INVENTORY_LIST_LOCATOR = "[data-test='inventory-list']"
